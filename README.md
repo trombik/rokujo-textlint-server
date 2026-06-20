@@ -114,6 +114,23 @@ The following command runs the server on 127.0.0.1 port 9000.
 ```console
 node server.js -a 127.0.0.1 -p 9000
 ```
+Update `textlint.groovy` accordingly. The following lines in the script must be updated.
+
+```diff
+--- a/textlint.groovy
++++ b/textlint.groovy
+@@ -23,8 +23,8 @@ import org.omegat.util.Log
+ import groovy.json.JsonOutput
+ import groovy.json.JsonSlurper
+
+-String textlintUrl = "http://127.0.0.1:4000/lint"
+-String configUrl = "http://127.0.0.1:4000/config"
++String textlintUrl = "http://127.0.0.1:9000/lint"
++String configUrl = "http://127.0.0.1:9000/config"
+
+ // The issue claass based on SimpleIssue
+ class TextlintIssue extends SimpleIssue {
+```
 
 ## Successful Log Messages
 
