@@ -97,6 +97,8 @@ Open OmegaT and load a project.
 If the setup is successful, there should be `textlint` in `Check issue types`
 dialog (CTRL + Shift + V).
 
+![Screenshot of OmegaT's Select issue types dialog](assets/select_issue_types.png)
+
 ### Command Line Options
 
 ```console
