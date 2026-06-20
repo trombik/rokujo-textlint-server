@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "textlint": "^15.7.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.5.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.6.0",
+    "prettier": "^3.8.4"
+  },
+  "scripts": {
+    "lint": "eslint \"**/*.{js,mjs,cjs}\"",
+    "lint:fix": "eslint \"**/*.{js,mjs,cjs}\" --fix",
+    "format": "prettier --write \"**/*.{js,mjs,cjs,json}\"",
+    "format:check": "prettier --check \"**/*.{js,mjs,cjs,json}\""
+  }
+}
