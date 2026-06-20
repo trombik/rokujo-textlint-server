@@ -151,7 +151,7 @@ Info: [textlint] Active Server Configuration: {"rule":[{"id":" ...
 
 ## License
 
-MIT. See (LICENSE)[LICENSE].
+MIT. See [LICENSE](LICENSE).
 
 ## Development
 
