@@ -8,9 +8,11 @@ With the server and an OmegaT script, you can integrate `textlint` into OmegaT'.
 
 `textlint.groovy` script is a script that registers [an issue provider](https://omegat.sourceforge.io/javadoc-standard/org/omegat/gui/issues/IIssueProvider.html) and provides a native check interface.
 
-[![Screenshot of OmegaT's Check issues dialog](assets/check_issues_dialog.png)]
+![Screenshot of OmegaT's Check issues dialog](assets/check_issues_dialog.png)
 
 As `textlint` rules for projects are per project, you can easily use different rules for different projects.
+
+## Table of Contents
 
 <!-- vim-markdown-toc GFM -->
 
@@ -26,15 +28,16 @@ As `textlint` rules for projects are per project, you can easily use different r
 
 ## Prerequisites
 
-* OmegaT
-* Node.js (v18.3.0 or higher)
-* npm
+* OmegaT (see [Install OmegaT](https://omegat.org/install))
+* Node.js (v18.3.0 or higher) and npm (see [Downloading and installing Node.js and npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm))
+* git (see [Git - Install](https://git-scm.com/install/))
 
 ## Installation
 
 Clone this repository to your local machine and install the dependencies:
 
 ```console
+git clone https://github.com/trombik/rokujo-textlint-server.git
 cd rokujo-textlint-server
 npm install
 ```
